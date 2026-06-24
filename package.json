@@ -23,15 +23,20 @@
     "ws": "^8.6.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@tsconfig/node24": "^24.0.4",
     "@types/body-parser": "^1.19.0",
     "@types/cookie-parser": "^1.4.2",
     "@types/debug": "^4.1.12",
     "@types/express": "^5.0.1",
-    "@types/node": "^25.0.3",
+    "@types/node": "^26.0.0",
     "@types/ws": "^8.5.3",
     "auto-changelog": "^2.4.0",
-    "nodemon": "^3.0.1"
+    "eslint": "^10.5.0",
+    "globals": "^17.7.0",
+    "nodemon": "^3.0.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.1"
   },
   "auto-changelog": {
     "template": "keepachangelog",
