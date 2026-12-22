@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "nodemon index.js",
+    "start": "node --watch index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "version": "auto-changelog -p && git add CHANGELOG.md"
   },
@@ -16,7 +16,7 @@
     "chums-local-modules": "github:ChumsInc/chums-local-modules",
     "cookie-parser": "^1.4.5",
     "debug": "^4.3.1",
-    "dotenv": "^17.2.3",
+    "dotenv": "^18.0.9",
     "express": "^5.1.0",
     "helmet": "^8.0.0",
     "mysql2": "^3.3.0",
@@ -34,7 +34,6 @@
     "auto-changelog": "^2.4.0",
     "eslint": "^10.5.0",
     "globals": "^17.7.0",
-    "nodemon": "^3.0.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.61.1"
   },
@@ -42,15 +41,5 @@
     "template": "keepachangelog",
     "unreleased": true,
     "commitLimit": false
-  },
-  "nodemonConfig": {
-    "ignore": [
-      "node_modules"
-    ],
-    "delay": 1000,
-    "watch": [
-      "src",
-      "views"
-    ]
   }
 }
